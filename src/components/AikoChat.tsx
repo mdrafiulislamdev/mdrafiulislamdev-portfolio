@@ -95,7 +95,7 @@ export default function AikoChat() {
   };
 
   return (
-    <div className="fixed bottom-24 right-5 z-[999] flex flex-col items-end gap-3">
+    <div className="fixed bottom-5 right-5 z-[999] flex flex-col items-end gap-3">
       <style>{`
         @keyframes aiko-pop { from { opacity:0; transform: translateY(14px) scale(.97);} to { opacity:1; transform:none;} }
         @keyframes aiko-dot { 0%,60%,100% { transform: translateY(0); opacity:.4;} 30% { transform: translateY(-4px); opacity:1;} }
